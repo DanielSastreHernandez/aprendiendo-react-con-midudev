@@ -1,0 +1,21 @@
+{
+  "name": "aprendiendo-react-con-midudev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanielSastreHernandez/aprendiendo-react-con-midudev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DanielSastreHernandez/aprendiendo-react-con-midudev/issues"
+  },
+  "homepage": "https://github.com/DanielSastreHernandez/aprendiendo-react-con-midudev#readme"
+}
